@@ -1,0 +1,1 @@
+Kötü söz kullanmamaya dikkat edelim 🙏 
